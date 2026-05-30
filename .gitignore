@@ -1,0 +1,38 @@
+# OS Metadata
+.DS_Store
+Thumbs.db
+*.swp
+
+# Python Virtual Environments & Packages
+.venv/
+venv/
+env/
+ENV/
+bin/
+lib/
+include/
+share/
+pyvenv.cfg
+.python-version
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Project Data (Ignore large CSV dataset to keep repository clean)
+data/raw/retail_dataset.csv
+data/processed/
+
+# Ignore outputs if they are large or regeneratable, but keep the directories
+outputs/**/*.png
+outputs/**/*.csv
+outputs/**/*.json
+outputs/**/*.html
+outputs/**/*.joblib
+outputs/**/*.pkl

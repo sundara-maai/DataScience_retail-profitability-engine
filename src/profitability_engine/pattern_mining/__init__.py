@@ -1,0 +1,1 @@
+"""Pattern Mining module."""
